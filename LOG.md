@@ -8,3 +8,8 @@
 - Found: credit reporting is 89% of all complaints; only 3.3% have narrative text (opt-in, so not a random sample).
 - Decision: focus Project 1 on non-credit-reporting complaints (~114K), where banks and fintechs compete.
 - Next: convert CSV to Parquet, then company-level analysis (volume, timely response, resolution type).
+
+## 2026-12-18
+- Company-level analysis on non-credit-reporting complaints (02_company_analysis.ipynb).
+- Found: student loan servicers are the only timeliness outliers; resolution mix differs a lot between banks. Details in notebook.
+- Next: compare banks within the same product before trusting the resolution gap.
