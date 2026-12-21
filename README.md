@@ -14,3 +14,4 @@
 - Product categories are chosen by the person filing, so they're noisy (e.g., credit bureaus appear under debt collection).
 - Only 3.3% of complaints include narrative text, and sharing it is opt-in, so narratives aren't a random sample.
 - Complaint counts aren't adjusted for company size (the data has no customer counts).
+- Company response is self-reported by companies; labeling practices may differ.

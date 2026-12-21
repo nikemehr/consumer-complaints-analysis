@@ -13,3 +13,6 @@
 - Company-level analysis on non-credit-reporting complaints (02_company_analysis.ipynb).
 - Found: student loan servicers are the only timeliness outliers; resolution mix differs a lot between banks. Details in notebook.
 - Next: compare banks within the same product before trusting the resolution gap.
+
+## 2026-12-21
+- Within the same product, Bank of America reports monetary relief 3–5× as often as Chase. Product mix doesn't explain the gap; differences in issue type or in how banks label outcomes might.
