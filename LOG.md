@@ -16,3 +16,6 @@
 
 ## 2026-12-21
 - Within the same product, Bank of America reports monetary relief 3–5× as often as Chase. Product mix doesn't explain the gap; differences in issue type or in how banks label outcomes might.
+
+## 2026-12-21
+- Charts. The charts provide a clearer visual representation of what we found through the company analysis.
